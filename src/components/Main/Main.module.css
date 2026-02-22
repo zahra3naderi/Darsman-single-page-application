@@ -1,0 +1,11 @@
+.Main{
+    width: 80%;
+    color:white;
+    background-color: var(--first-color); 
+    padding: 1rem;
+    border-right: 2px solid rgba(255, 255, 255, 0.15);  
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}

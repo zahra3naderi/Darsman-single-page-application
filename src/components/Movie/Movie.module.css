@@ -1,0 +1,26 @@
+.Movie{
+    width:15rem;
+    height:25rem;
+    text-align: center;
+    border:1px solid rgba(255, 255, 255, 0.151);
+    border-radius: 1rem;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.151);
+    padding: 1rem;
+    margin: 1rem;
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap:0.5rem;
+    transition:all 0.3s;
+}
+
+.Movie:hover{
+    transform: scale(1.05);
+    background-color: var(--second-color);
+}
+
+.poster{
+    width:11rem;
+    height:auto;
+}
