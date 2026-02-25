@@ -13,15 +13,17 @@ function Slideshow() {
     
 
     const nextImageHandler=()=>{
-           setActiveIndex(prevIndex=>(prevIndex+1<images.length)?prevIndex+1 : 0) ;                 
+        //    setActiveIndex(prevIndex=>(prevIndex+1<images.length)?prevIndex+1 : 0) ;
+           setActiveIndex(prevIndex=>((prevIndex+1) % images.length) );                  
     }
 
     const prevImageHandler=()=>{
           
-            setActiveIndex(prevIndex=>prevIndex>0 ? prevIndex-1 : images.length-1)  ;                        
+            // setActiveIndex(prevIndex=>prevIndex>0 ? prevIndex-1 : images.length-1)  ;
+            setActiveIndex(prevIndex=>(prevIndex-1+images.length) % images.length)  ;
+            
+    
     }
-    
-    
     return (
 
         <div className={styles.SlideShow}>

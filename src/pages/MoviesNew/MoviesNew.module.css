@@ -1,0 +1,7 @@
+.MoviesNew{
+    width: 100%;
+    height:180vh;
+    
+    display:flex;
+    background-color: var(--first-color);    
+}

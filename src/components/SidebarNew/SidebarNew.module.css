@@ -1,0 +1,40 @@
+.SidebarNew{
+    width: 20%;
+    background-color: var(--first-color);
+    color:white;
+    padding: 2rem;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap:1rem    
+}
+
+.genreBtn{
+    width:95%;
+    height:2rem;
+    background-color: var(--third-color);
+    color:var(--first-color);
+    padding:0.5rem ;
+    font-size: 1rem;
+    border-radius: 0.5rem;
+    transition-duration: 0.3s;
+}
+.genreBtn:hover{
+   background-color: var(--second-color); 
+   color:var(--third-color)
+}
+
+.search-box{
+    width:95%;
+    padding: 0.2rem;
+    border: none;
+    border-radius: 0.5rem;
+    transform: all 0.3s;
+}
+
+.search-box:focus{
+   width:96%;
+   outline: 1px solid var(--third-color);
+    outline-offset: 0.25rem;
+}
